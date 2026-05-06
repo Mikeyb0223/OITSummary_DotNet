@@ -1,0 +1,6 @@
+namespace OITSummary_DotNet.Areas.HelpPage.ModelDescriptions
+{
+    public class DictionaryModelDescription : KeyValuePairModelDescription
+    {
+    }
+}

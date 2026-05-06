@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SelfAssessment.Api/SelfAssessment.Api.csproj" />
+  <Project Path="SelfAssessment.Shared/SelfAssessment.Shared.csproj" />
+  <Project Path="SelfAssessment.Web/SelfAssessment.Web.csproj" />
+</Solution>

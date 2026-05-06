@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/SelfAssessment/">
+    <Project Path="SelfAssessment/SelfAssessment.Api/SelfAssessment.Api.csproj" />
+    <Project Path="SelfAssessment/SelfAssessment.Shared/SelfAssessment.Shared.csproj" />
+    <Project Path="SelfAssessment/SelfAssessment.Web/SelfAssessment.Web.csproj" />
+  </Folder>
+  <Project Path="OITSummary_DotNet/OITSummary_DotNet.csproj" Id="dd810201-647f-4428-8620-e137177ec20e" />
+</Solution>
